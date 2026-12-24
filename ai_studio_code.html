@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>대박공방 | 사주 맞춤 천연 원석 오행 팔찌</title>
+
+  <!-- 부드럽고 따뜻한 감성의 한글 웹폰트 (고운 돋움 & 고운 바탕) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      /* 따뜻한 베이커리 감성 베이지 & 브라운 팔레트 */
+      --hero-beige: #AD9466;
+      --bg-cream: #FAF5EC;
+      --bg-latte: #F2E8D8;
+      --surface: #FFFDF9;
+      --brown-dark: #3B291C;
+      --brown-main: #8C5E3C;
+      --brown-muted: #766252;
+      --border-warm: #E6D8C5;
+
+      /* 눈에 띄는 검정색 주문 버튼 */
+      --btn-black: #141414;
+      --btn-black-hover: #2E2E2E;
+
+      /* 오행 5가지 포인트 컬러 (차분한 어스 톤) */
+      --water-color: #466985;
+      --earth-color: #A8763E;
+      --wood-color:  #547A5E;
+      --metal-color: #96815E;
+      --fire-color:  #B55442;
+
+      --shadow-soft: 0 10px 28px rgba(59, 41, 28, 0.06);
+      --shadow-card-hover: 0 22px 44px rgba(59, 41, 28, 0.14);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Gowun Dodum', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--brown-dark);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Gowun Batang', serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* 상단 네비게이션 (브랜드 이름 '대박공방'과 한 줄 소개) */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(250, 245, 236, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-warm);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 76px;
+      padding: 10px 0;
+      gap: 16px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+    }
+
+    .nav-mascot-thumb {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: #FFF3DC;
+      border: 1.5px solid var(--hero-beige);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .nav-mascot-thumb img,
+    .nav-mascot-thumb svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .brand-oneliner {
+      font-size: 0.9rem;
+      color: var(--brown-muted);
+      padding-left: 14px;
+      border-left: 1px solid var(--border-warm);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 0.96rem;
+      color: var(--brown-muted);
+      flex-shrink: 0;
+    }
+
+    .nav-links a {
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--brown-dark);
+    }
+
+    /* 풀 너비 히어로 영역 (#AD9466) */
+    .hero-full {
+      width: 100%;
+      background-color: #AD9466;
+      background-image: radial-gradient(circle at 50% 30%, rgba(255, 249, 238, 0.16) 0%, rgba(173, 148, 102, 0) 70%);
+      color: #FFFDF9;
+      padding: 84px 24px 88px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    .hero-mascot-wrap {
+      width: 128px;
+      height: 128px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background-color: #FFF3DC;
+      border: 4px solid rgba(255, 253, 249, 0.65);
+      box-shadow: 0 14px 32px rgba(59, 41, 28, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      transition: transform 0.35s ease;
+    }
+
+    .hero-mascot-wrap:hover {
+      transform: scale(1.06) rotate(-3deg);
+    }
+
+    .hero-mascot-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background-color: rgba(255, 253, 249, 0.18);
+      border: 1px solid rgba(255, 253, 249, 0.35);
+      color: #FFFDF9;
+      font-size: 0.92rem;
+      letter-spacing: 0.03em;
+      margin-bottom: 22px;
+    }
+
+    .hero-full h1 {
+      font-size: clamp(2rem, 4.4vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.42;
+      color: #FFFFFF;
+      margin-bottom: 20px;
+      word-break: keep-all;
+      text-shadow: 0 2px 14px rgba(59, 41, 28, 0.16);
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      color: rgba(255, 253, 249, 0.94);
+      max-width: 600px;
+      margin: 0 auto 36px;
+      word-break: keep-all;
+    }
+
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 34px;
+      background-color: #FFFDF9;
+      color: var(--brown-dark);
+      border-radius: 999px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      box-shadow: 0 10px 26px rgba(59, 41, 28, 0.18);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    .hero-btn:hover {
+      transform: translateY(-3px);
+      background-color: #FAF5EC;
+      box-shadow: 0 14px 30px rgba(59, 41, 28, 0.24);
+    }
+
+    /* 신뢰감 포인트 바 */
+    .trust-bar {
+      background-color: var(--bg-latte);
+      border-bottom: 1px solid var(--border-warm);
+      padding: 30px 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      text-align: center;
+    }
+
+    .trust-item h3 {
+      font-size: 1.05rem;
+      color: var(--brown-dark);
+      margin-bottom: 4px;
+    }
+
+    .trust-item p {
+      font-size: 0.9rem;
+      color: var(--brown-muted);
+    }
+
+    /* 섹션 공통 */
+    .section {
+      padding: 88px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+      margin-bottom: 10px;
+      color: var(--brown-dark);
+    }
+
+    .section-header p {
+      color: var(--brown-muted);
+      font-size: 1.04rem;
+    }
+
+    /* 기운 선택 도우미 (오행 5가지) */
+    .element-helper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 44px;
+    }
+
+    .helper-label {
+      font-size: 0.94rem;
+      color: var(--brown-muted);
+      margin-right: 4px;
+    }
+
+    .helper-btn {
+      padding: 9px 17px;
+      border-radius: 999px;
+      border: 1px solid var(--border-warm);
+      background-color: var(--surface);
+      color: var(--brown-dark);
+      font-family: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .helper-btn:hover,
+    .helper-btn.active {
+      background-color: var(--hero-beige);
+      color: #FFFDF9;
+      border-color: var(--hero-beige);
+    }
+
+    /* 대표 상품 5가지 카드 레이아웃 (3+2 중앙 균형 배치) */
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .product-card {
+      flex: 0 1 calc(33.333% - 20px);
+      min-width: 300px;
+      max-width: 360px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-soft);
+      /* 마우스 호버 시 부드럽게 살짝 올라오는 효과 */
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-12px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: #D2BFA6;
+    }
+
+    .product-card.highlighted {
+      border: 2px solid var(--hero-beige);
+      transform: translateY(-12px);
+      box-shadow: var(--shadow-card-hover);
+    }
+
+    .card-visual {
+      background-color: var(--bg-cream);
+      border-radius: var(--radius-md);
+      padding: 28px 16px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .element-pill {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      color: #FFF;
+      letter-spacing: 0.02em;
+    }
+
+    .pill-water { background-color: var(--water-color); }
+    .pill-earth { background-color: var(--earth-color); }
+    .pill-wood  { background-color: var(--wood-color); }
+    .pill-metal { background-color: var(--metal-color); }
+    .pill-fire  { background-color: var(--fire-color); }
+
+    .bracelet-svg {
+      width: 152px;
+      height: 152px;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .product-card:hover .bracelet-svg {
+      transform: rotate(10deg) scale(1.05);
+    }
+
+    .product-title {
+      font-size: 1.38rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--brown-dark);
+    }
+
+    .product-stones {
+      font-size: 0.86rem;
+      color: var(--brown-main);
+      margin-bottom: 14px;
+    }
+
+    .product-desc {
+      font-size: 0.96rem;
+      color: var(--brown-muted);
+      line-height: 1.7;
+      margin-bottom: 24px;
+      flex-grow: 1;
+      word-break: keep-all;
+    }
+
+    .product-price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border-warm);
+      margin-bottom: 20px;
+    }
+
+    .price-label {
+      font-size: 0.9rem;
+      color: var(--brown-muted);
+    }
+
+    .product-price {
+      font-size: 1.42rem;
+      font-weight: 700;
+      font-family: 'Gowun Batang', serif;
+      color: var(--brown-dark);
+    }
+
+    /* 검정색 배경 + 흰색 폰트, 크고 눈에 띄는 주문하기 버튼 */
+    .btn-order {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      padding: 18px 24px;
+      background-color: var(--btn-black);
+      color: #FFFFFF;
+      border-radius: var(--radius-md);
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      box-shadow: 0 8px 20px rgba(20, 20, 20, 0.18);
+      transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-order:hover {
+      background-color: var(--btn-black-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(20, 20, 20, 0.25);
+    }
+
+    .btn-order:active {
+      transform: scale(0.98);
+    }
+
+    .kakao-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #FEE500;
+    }
+
+    /* 공방 안내 배너 */
+    .craft-note {
+      background-color: var(--bg-latte);
+      border-radius: var(--radius-lg);
+      padding: 42px 32px;
+      text-align: center;
+      border: 1px solid var(--border-warm);
+      margin-top: 64px;
+    }
+
+    .craft-note h3 {
+      font-size: 1.32rem;
+      margin-bottom: 10px;
+      color: var(--brown-dark);
+    }
+
+    .craft-note p {
+      color: var(--brown-muted);
+      font-size: 0.98rem;
+      max-width: 640px;
+      margin: 0 auto 24px;
+      word-break: keep-all;
+    }
+
+    .craft-kakao-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 30px;
+      background-color: var(--btn-black);
+      color: #FFFFFF;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .craft-kakao-btn:hover {
+      background-color: var(--btn-black-hover);
+      transform: translateY(-2px);
+    }
+
+    /* 하단 푸터 */
+    footer {
+      background-color: #362519;
+      color: #EAE0D5;
+      padding: 60px 0 42px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(234, 224, 213, 0.16);
+    }
+
+    .footer-brand h3 {
+      font-size: 1.45rem;
+      color: #FFFDF9;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand p {
+      font-size: 0.94rem;
+      color: #C9B9A8;
+      line-height: 1.8;
+    }
+
+    .footer-col h4 {
+      font-size: 1rem;
+      color: #FFFDF9;
+      margin-bottom: 14px;
+      font-family: 'Gowun Batang', serif;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      font-size: 0.92rem;
+      color: #C9B9A8;
+      line-height: 2;
+    }
+
+    .insta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding: 9px 16px;
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      color: #FFFDF9;
+      font-size: 0.9rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .insta-link:hover {
+      background-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #A49483;
+    }
+
+    /* 반응형 대응 */
+    @media (max-width: 1020px) {
+      .product-card {
+        flex: 0 1 calc(50% - 16px);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .product-card {
+        flex: 0 1 100%;
+        max-width: 440px;
+      }
+
+      .trust-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .brand-oneliner,
+      .nav-links {
+        display: none;
+      }
+
+      .hero-full {
+        padding: 64px 20px 66px;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 네비게이션 -->
+  <header>
+    <div class="container nav-inner">
+      <div class="brand-group">
+        <a href="#" class="brand-logo">
+          <!-- 상단 로고 옆 미니 다람쥐 마스코트 -->
+          <span class="nav-mascot-thumb">
+            <img src="mascot.png" alt="대박공방 마스코트" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <svg style="display:none;" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <rect width="120" height="120" fill="#FFF3DC"/>
+              <path d="M62 96 C95 96, 108 64, 100 38 C94 18, 70 16, 58 34 C50 46, 56 62, 68 62 C78 62, 74 78, 56 80 Z" fill="#9E5B32"/>
+              <polygon points="33,36 37,16 48,30" fill="#8C4B26"/>
+              <polygon points="56,30 67,16 71,36" fill="#8C4B26"/>
+              <polygon points="36,33 39,21 45,30" fill="#EAA8A2"/>
+              <polygon points="59,30 65,21 68,33" fill="#EAA8A2"/>
+              <ellipse cx="52" cy="80" rx="22" ry="26" fill="#8E512D"/>
+              <ellipse cx="52" cy="83" rx="14" ry="19" fill="#F5E3C8"/>
+              <circle cx="52" cy="48" r="22" fill="#9B5932"/>
+              <ellipse cx="52" cy="57" rx="13" ry="10" fill="#F5E3C8"/>
+              <rect x="29" y="40" width="46" height="3.5" rx="1.5" fill="#141414"/>
+              <path d="M32 42 H49 V49 C49 53, 45 55, 40.5 55 C36 55, 32 53, 32 49 Z" fill="#1C2228"/>
+              <path d="M55 42 H72 V49 C72 53, 68 55, 63.5 55 C59 55, 55 53, 55 49 Z" fill="#1C2228"/>
+              <ellipse cx="52" cy="57" rx="3" ry="2" fill="#3B2314"/>
+              <path d="M47 61 Q52 65 57 61" stroke="#3B2314" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M34 68 Q52 74 70 68" stroke="#E2B23B" stroke-width="4" fill="none" stroke-dasharray="3 3" stroke-linecap="round"/>
+              <circle cx="52" cy="83" r="8" fill="#E8BA42" stroke="#B8871B" stroke-width="1.5"/>
+              <rect x="50" y="81" width="4" height="4" fill="#9E5B32"/>
+            </svg>
+          </span>
+          <span class="serif">대박공방</span>
+        </a>
+        <span class="brand-oneliner">내 사주에 부족한 기운을 채우는 천연 원석 공방</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#products">오행 팔찌</a>
+        <a href="#craft">맞춤 제작 안내</a>
+        <a href="#contact">운영 및 문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 풀 너비 히어로 영역 (#AD9466) -->
+  <section class="hero-full">
+    <div class="hero-inner">
+      <div class="hero-mascot-wrap">
+        <img src="mascot.png" alt="대박공방 선글라스 다람쥐 마스코트" onerror="this.style.display='none'; document.getElementById('hero-mascot-svg').style.display='block';" />
+        <svg id="hero-mascot-svg" style="display:none; width:100%; height:100%;" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="대박공방 마스코트">
+          <defs>
+            <radialGradient id="furGrad" cx="42%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#B87145"/>
+              <stop offset="100%" stop-color="#7D4320"/>
+            </radialGradient>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FFE680"/>
+              <stop offset="50%" stop-color="#E5B035"/>
+              <stop offset="100%" stop-color="#B37D14"/>
+            </linearGradient>
+          </defs>
+          <rect width="200" height="200" fill="#FFF3DC"/>
+          <ellipse cx="95" cy="174" rx="52" ry="7" fill="#D9C3A3" fill-opacity="0.7"/>
+          <path d="M98 162 C154 164, 174 114, 162 66 C152 30, 114 26, 94 54 C80 74, 90 100, 110 100 C128 100, 122 128, 92 132 Z" fill="#A05C32"/>
+          <path d="M148 118 C152 136, 140 150, 124 154" stroke="#BA764C" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.65"/>
+          <polygon points="56,64 62,28 80,52" fill="#8C4B26"/>
+          <polygon points="94,52 112,28 118,64" fill="#8C4B26"/>
+          <polygon points="61,59 65,36 75,52" fill="#EAA8A2"/>
+          <polygon points="99,52 109,36 113,59" fill="#EAA8A2"/>
+          <ellipse cx="87" cy="134" rx="36" ry="42" fill="url(#furGrad)"/>
+          <ellipse cx="87" cy="138" rx="23" ry="32" fill="#F5E3C8"/>
+          <circle cx="87" cy="80" r="35" fill="url(#furGrad)"/>
+          <circle cx="63" cy="92" r="7" fill="#E68F85" opacity="0.45"/>
+          <circle cx="111" cy="92" r="7" fill="#E68F85" opacity="0.45"/>
+          <ellipse cx="87" cy="95" rx="21" ry="16" fill="#F5E3C8"/>
+          <rect x="49" y="66" width="76" height="5" rx="2.5" fill="#111111"/>
+          <path d="M54 69 H83 V80 C83 86, 76 90, 68.5 90 C61 90, 54 86, 54 80 Z" fill="#1A2026" stroke="#111111" stroke-width="2"/>
+          <path d="M91 69 H120 V80 C120 86, 113 90, 105.5 90 C98 90, 91 86, 91 80 Z" fill="#1A2026" stroke="#111111" stroke-width="2"/>
+          <line x1="60" y1="75" x2="72" y2="75" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+          <line x1="60" y1="81" x2="67" y2="81" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+          <line x1="97" y1="75" x2="109" y2="75" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+          <ellipse cx="87" cy="94" rx="5" ry="3.5" fill="#3A2112"/>
+          <path d="M78 101 Q87 108 96 101" stroke="#3A2112" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <g fill="url(#goldGrad)" stroke="#A67412" stroke-width="0.8">
+            <circle cx="56" cy="112" r="4.5"/>
+            <circle cx="64" cy="115" r="4.5"/>
+            <circle cx="72" cy="117" r="4.5"/>
+            <circle cx="80" cy="118" r="4.5"/>
+            <circle cx="94" cy="118" r="4.5"/>
+            <circle cx="102" cy="117" r="4.5"/>
+            <circle cx="110" cy="115" r="4.5"/>
+            <circle cx="118" cy="112" r="4.5"/>
+          </g>
+          <circle cx="87" cy="122" r="9.5" fill="url(#goldGrad)" stroke="#A67412" stroke-width="1.2"/>
+          <rect x="84.5" y="119.5" width="5" height="5" fill="#8C4B26"/>
+          <circle cx="87" cy="142" r="14.5" fill="url(#goldGrad)" stroke="#A67412" stroke-width="1.5"/>
+          <rect x="83" y="138" width="8" height="8" fill="#8C4B26"/>
+          <ellipse cx="70" cy="136" rx="8" ry="6" fill="#9E5B32"/>
+          <ellipse cx="104" cy="136" rx="8" ry="6" fill="#9E5B32"/>
+        </svg>
+      </div>
+
+      <span class="hero-kicker">대박공방 · 사주 맞춤 천연 원석 오행 팔찌</span>
+      <h1>
+        자기에게 딱 맞는 팔찌를<br />
+        염원을 담아 배송합니다.
+      </h1>
+      <p class="hero-sub">
+        갓 구운 빵처럼 따뜻한 정성으로, 당신의 사주에 꼭 필요한 오행의 기운을 엄선된 천연 원석에 담아 손목 위로 전해드립니다.
+      </p>
+      <a href="#products" class="hero-btn">
+        오행 팔찌 5종 보러가기
+      </a>
+    </div>
+  </section>
+
+  <!-- 신뢰감 포인트 바 -->
+  <div class="trust-bar">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <h3>100% 천연 원석 엄선</h3>
+        <p>인위적 염색 없이 자연의 맑은 기운을 담은 원석만 사용합니다.</p>
+      </div>
+      <div class="trust-item">
+        <h3>1:1 사주 맞춤 제작</h3>
+        <p>카카오톡 상담을 통해 부족한 오행을 세심하게 채워드립니다.</p>
+      </div>
+      <div class="trust-item">
+        <h3>정성스러운 수작업 마감</h3>
+        <p>매일 편안하게 착용하도록 손목 둘레에 맞춰 튼튼히 엮습니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 대표 상품 5가지 섹션 -->
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>대박공방 오행 충전 팔찌</h2>
+        <p>목·화·토·금·수, 지금 내 삶에 가장 필요한 기운을 선택해 보세요.</p>
+      </div>
+
+      <!-- 오행 5가지 추천 도우미 -->
+      <div class="element-helper">
+        <span class="helper-label">어떤 기운이 필요하신가요?</span>
+        <button class="helper-btn" data-target="water">지혜와 재물 흐름 (水)</button>
+        <button class="helper-btn" data-target="earth">마음의 안정과 신뢰 (土)</button>
+        <button class="helper-btn" data-target="wood">새로운 시작과 활력 (木)</button>
+        <button class="helper-btn" data-target="metal">결단력과 성취 (金)</button>
+        <button class="helper-btn" data-target="fire">열정과 밝은 에너지 (火)</button>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- 상품 1: 물기운 충전 팔찌 -->
+        <article class="product-card" data-element="water">
+          <div class="card-visual">
+            <span class="element-pill pill-water">水 · 물기운</span>
+            <svg class="bracelet-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="물기운 충전 팔찌 일러스트">
+              <circle cx="80" cy="80" r="52" stroke="#D8C7B4" stroke-width="2" stroke-dasharray="4 4"/>
+              <g>
+                <circle cx="80" cy="28" r="11" fill="#3C5A78"/>
+                <circle cx="106" cy="35" r="10" fill="#6B93B3"/>
+                <circle cx="125" cy="54" r="10.5" fill="#466985"/>
+                <circle cx="132" cy="80" r="10" fill="#89B0C9"/>
+                <circle cx="125" cy="106" r="10.5" fill="#3C5A78"/>
+                <circle cx="106" cy="125" r="10" fill="#6B93B3"/>
+                <circle cx="80" cy="132" r="11" fill="#2E4760"/>
+                <circle cx="54" cy="125" r="10" fill="#89B0C9"/>
+                <circle cx="35" cy="106" r="10.5" fill="#466985"/>
+                <circle cx="28" cy="80" r="10" fill="#6B93B3"/>
+                <circle cx="35" cy="54" r="10.5" fill="#3C5A78"/>
+                <circle cx="54" cy="35" r="10" fill="#89B0C9"/>
+                <circle cx="77" cy="25" r="3" fill="#FFFFFF" fill-opacity="0.45"/>
+                <circle cx="122" cy="51" r="2.5" fill="#FFFFFF" fill-opacity="0.4"/>
+                <circle cx="77" cy="129" r="3" fill="#FFFFFF" fill-opacity="0.4"/>
+              </g>
+            </svg>
+          </div>
+
+          <h3 class="product-title">물기운 충전 팔찌</h3>
+          <div class="product-stones">라피스라줄리 · 아쿠아마린 · 백수정</div>
+          <p class="product-desc">
+            사주에 수(水) 기운이 부족해 생각이 복잡하거나 일이 막힐 때 추천합니다. 맑은 물처럼 막힌 재물운과 인연의 흐름을 부드럽게 열어주고 명석한 지혜를 돕습니다.
+          </p>
+
+          <div class="product-price-row">
+            <span class="price-label">맞춤 제작가</span>
+            <span class="product-price">48,000원</span>
+          </div>
+
+          <a href="http://pf.kakao.com/_ulqkX" target="_blank" rel="noopener noreferrer" class="btn-order">
+            <span class="kakao-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.48 2 10.77c0 2.75 1.83 5.16 4.58 6.53l-.95 3.49c-.08.31.26.57.53.39l4.06-2.7c.58.08 1.18.12 1.78.12 5.52 0 10-3.48 10-7.77S17.52 3 12 3z"/></svg>
+            </span>
+            주문하기
+          </a>
+        </article>
+
+        <!-- 상품 2: 흙기운 충전 팔찌 -->
+        <article class="product-card" data-element="earth">
+          <div class="card-visual">
+            <span class="element-pill pill-earth">土 · 흙기운</span>
+            <svg class="bracelet-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="흙기운 충전 팔찌 일러스트">
+              <circle cx="80" cy="80" r="52" stroke="#D8C7B4" stroke-width="2" stroke-dasharray="4 4"/>
+              <g>
+                <circle cx="80" cy="28" r="11" fill="#8C5E3C"/>
+                <circle cx="106" cy="35" r="10" fill="#C49354"/>
+                <circle cx="125" cy="54" r="10.5" fill="#A8763E"/>
+                <circle cx="132" cy="80" r="10" fill="#D4AC72"/>
+                <circle cx="125" cy="106" r="10.5" fill="#8C5E3C"/>
+                <circle cx="106" cy="125" r="10" fill="#C49354"/>
+                <circle cx="80" cy="132" r="11" fill="#6F472B"/>
+                <circle cx="54" cy="125" r="10" fill="#D4AC72"/>
+                <circle cx="35" cy="106" r="10.5" fill="#A8763E"/>
+                <circle cx="28" cy="80" r="10" fill="#C49354"/>
+                <circle cx="35" cy="54" r="10.5" fill="#8C5E3C"/>
+                <circle cx="54" cy="35" r="10" fill="#D4AC72"/>
+                <circle cx="77" cy="25" r="3" fill="#FFFFFF" fill-opacity="0.45"/>
+                <circle cx="122" cy="51" r="2.5" fill="#FFFFFF" fill-opacity="0.4"/>
+                <circle cx="77" cy="129" r="3" fill="#FFFFFF" fill-opacity="0.4"/>
+              </g>
+            </svg>
+          </div>
+
+          <h3 class="product-title">흙기운 충전 팔찌</h3>
+          <div class="product-stones">옐로우 호안석 · 시트린 · 스모키쿼츠</div>
+          <p class="product-desc">
+            사주에 토(土) 기운이 부족해 마음의 중심이 흔들리거나 재물이 모이지 않을 때 추천합니다. 대지처럼 단단한 안정감과 신뢰감을 더해주고 모아둔 복을 지켜줍니다.
+          </p>
+
+          <div class="product-price-row">
+            <span class="price-label">맞춤 제작가</span>
+            <span class="product-price">52,000원</span>
+          </div>
+
+          <a href="http://pf.kakao.com/_ulqkX" target="_blank" rel="noopener noreferrer" class="btn-order">
+            <span class="kakao-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.48 2 10.77c0 2.75 1.83 5.16 4.58 6.53l-.95 3.49c-.08.31.26.57.53.39l4.06-2.7c.58.08 1.18.12 1.78.12 5.52 0 10-3.48 10-7.77S17.52 3 12 3z"/></svg>
+            </span>
+            주문하기
+          </a>
+        </article>
+
+        <!-- 상품 3: 목기운 충전 팔찌 -->
+        <article class="product-card" data-element="wood">
+          <div class="card-visual">
+            <span class="element-pill pill-wood">木 · 목기운</span>
+            <svg class="bracelet-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="목기운 충전 팔찌 일러스트">
+              <circle cx="80" cy="80" r="52" stroke="#D8C7B4" stroke-width="2" stroke-dasharray="4 4"/>
+              <g>
+                <circle cx="80" cy="28" r="11" fill="#46684F"/>
+                <circle cx="106" cy="35" r="10" fill="#70977A"/>
+                <circle cx="125" cy="54" r="10.5" fill="#547A5E"/>
+                <circle cx="132" cy="80" r="10" fill="#8FB397"/>
+                <circle cx="125" cy="106" r="10.5" fill="#46684F"/>
+                <circle cx="106" cy="125" r="10" fill="#70977A"/>
+                <circle cx="80" cy="132" r="11" fill="#35523D"/>
+                <circle cx="54" cy="125" r="10" fill="#8FB397"/>
+                <circle cx="35" cy="106" r="10.5" fill="#547A5E"/>
+                <circle cx="28" cy="80" r="10" fill="#70977A"/>
+                <circle cx="35" cy="54" r="10.5" fill="#46684F"/>
+                <circle cx="54" cy="35" r="10" fill="#8FB397"/>
+                <circle cx="77" cy="25" r="3" fill="#FFFFFF" fill-opacity="0.45"/>
+                <circle cx="122" cy="51" r="2.5" fill="#FFFFFF" fill-opacity="0.4"/>
+                <circle cx="77" cy="129" r="3" fill="#FFFFFF" fill-opacity="0.4"/>
+              </g>
+            </svg>
+          </div>
+
+          <h3 class="product-title">목기운 충전 팔찌</h3>
+          <div class="product-stones">그린 아벤츄린 · 천연 비취 · 프레나이트</div>
+          <p class="product-desc">
+            사주에 목(木) 기운이 부족해 의욕이 떨어지거나 새로운 도전을 망설일 때 추천합니다. 봄날의 새싹처럼 건강한 생명력과 추진력을 불어넣어 성장을 돕습니다.
+          </p>
+
+          <div class="product-price-row">
+            <span class="price-label">맞춤 제작가</span>
+            <span class="product-price">49,000원</span>
+          </div>
+
+          <a href="http://pf.kakao.com/_ulqkX" target="_blank" rel="noopener noreferrer" class="btn-order">
+            <span class="kakao-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.48 2 10.77c0 2.75 1.83 5.16 4.58 6.53l-.95 3.49c-.08.31.26.57.53.39l4.06-2.7c.58.08 1.18.12 1.78.12 5.52 0 10-3.48 10-7.77S17.52 3 12 3z"/></svg>
+            </span>
+            주문하기
+          </a>
+        </article>
+
+        <!-- 상품 4: 금기운 충전 팔찌 -->
+        <article class="product-card" data-element="metal">
+          <div class="card-visual">
+            <span class="element-pill pill-metal">金 · 금기운</span>
+            <svg class="bracelet-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="금기운 충전 팔찌 일러스트">
+              <circle cx="80" cy="80" r="52" stroke="#D8C7B4" stroke-width="2" stroke-dasharray="4 4"/>
+              <g>
+                <circle cx="80" cy="28" r="11" fill="#C9A86A"/>
+                <circle cx="106" cy="35" r="10" fill="#E6DFD3"/>
+                <circle cx="125" cy="54" r="10.5" fill="#A69B8D"/>
+                <circle cx="132" cy="80" r="10" fill="#DFC99B"/>
+                <circle cx="125" cy="106" r="10.5" fill="#C9A86A"/>
+                <circle cx="106" cy="125" r="10" fill="#E6DFD3"/>
+                <circle cx="80" cy="132" r="11" fill="#8C7B65"/>
+                <circle cx="54" cy="125" r="10" fill="#DFC99B"/>
+                <circle cx="35" cy="106" r="10.5" fill="#A69B8D"/>
+                <circle cx="28" cy="80" r="10" fill="#E6DFD3"/>
+                <circle cx="35" cy="54" r="10.5" fill="#C9A86A"/>
+                <circle cx="54" cy="35" r="10" fill="#DFC99B"/>
+                <circle cx="77" cy="25" r="3" fill="#FFFFFF" fill-opacity="0.65"/>
+                <circle cx="122" cy="51" r="2.5" fill="#FFFFFF" fill-opacity="0.55"/>
+                <circle cx="77" cy="129" r="3" fill="#FFFFFF" fill-opacity="0.55"/>
+              </g>
+            </svg>
+          </div>
+
+          <h3 class="product-title">금기운 충전 팔찌</h3>
+          <div class="product-stones">금침수정 · 화이트 문스톤 · 실버 실리콘</div>
+          <p class="product-desc">
+            사주에 금(金) 기운이 부족해 결단력이 약하거나 일의 마무리가 아쉬울 때 추천합니다. 단단한 실행력과 재물의 결실을 맺게 해주며 흔들리지 않는 집중력을 길러줍니다.
+          </p>
+
+          <div class="product-price-row">
+            <span class="price-label">맞춤 제작가</span>
+            <span class="product-price">53,000원</span>
+          </div>
+
+          <a href="http://pf.kakao.com/_ulqkX" target="_blank" rel="noopener noreferrer" class="btn-order">
+            <span class="kakao-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.48 2 10.77c0 2.75 1.83 5.16 4.58 6.53l-.95 3.49c-.08.31.26.57.53.39l4.06-2.7c.58.08 1.18.12 1.78.12 5.52 0 10-3.48 10-7.77S17.52 3 12 3z"/></svg>
+            </span>
+            주문하기
+          </a>
+        </article>
+
+        <!-- 상품 5: 화기운 충전 팔찌 -->
+        <article class="product-card" data-element="fire">
+          <div class="card-visual">
+            <span class="element-pill pill-fire">火 · 화기운</span>
+            <svg class="bracelet-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="화기운 충전 팔찌 일러스트">
+              <circle cx="80" cy="80" r="52" stroke="#D8C7B4" stroke-width="2" stroke-dasharray="4 4"/>
+              <g>
+                <circle cx="80" cy="28" r="11" fill="#9E3B33"/>
+                <circle cx="106" cy="35" r="10" fill="#D16B4F"/>
+                <circle cx="125" cy="54" r="10.5" fill="#B55442"/>
+                <circle cx="132" cy="80" r="10" fill="#DF896B"/>
+                <circle cx="125" cy="106" r="10.5" fill="#9E3B33"/>
+                <circle cx="106" cy="125" r="10" fill="#D16B4F"/>
+                <circle cx="80" cy="132" r="11" fill="#7D2B24"/>
+                <circle cx="54" cy="125" r="10" fill="#DF896B"/>
+                <circle cx="35" cy="106" r="10.5" fill="#B55442"/>
+                <circle cx="28" cy="80" r="10" fill="#D16B4F"/>
+                <circle cx="35" cy="54" r="10.5" fill="#9E3B33"/>
+                <circle cx="54" cy="35" r="10" fill="#DF896B"/>
+                <circle cx="77" cy="25" r="3" fill="#FFFFFF" fill-opacity="0.45"/>
+                <circle cx="122" cy="51" r="2.5" fill="#FFFFFF" fill-opacity="0.4"/>
+                <circle cx="77" cy="129" r="3" fill="#FFFFFF" fill-opacity="0.4"/>
+              </g>
+            </svg>
+          </div>
+
+          <h3 class="product-title">화기운 충전 팔찌</h3>
+          <div class="product-stones">레드 가넷 · 카넬리안 · 선스톤</div>
+          <p class="product-desc">
+            사주에 화(火) 기운이 부족해 기력이 약하거나 사람들과의 따뜻한 온기가 필요할 때 추천합니다. 맑은 모닥불처럼 밝은 열정과 활기, 좋은 인연을 끌어당기는 매력을 채워줍니다.
+          </p>
+
+          <div class="product-price-row">
+            <span class="price-label">맞춤 제작가</span>
+            <span class="product-price">51,000원</span>
+          </div>
+
+          <a href="http://pf.kakao.com/_ulqkX" target="_blank" rel="noopener noreferrer" class="btn-order">
+            <span class="kakao-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.48 2 10.77c0 2.75 1.83 5.16 4.58 6.53l-.95 3.49c-.08.31.26.57.53.39l4.06-2.7c.58.08 1.18.12 1.78.12 5.52 0 10-3.48 10-7.77S17.52 3 12 3z"/></svg>
+            </span>
+            주문하기
+          </a>
+        </article>
+
+      </div>
+
+      <!-- 공방 안내 배너 -->
+      <div id="craft" class="craft-note">
+        <h3>내 사주에 어떤 기운이 부족한지 모르시겠다면?</h3>
+        <p>
+          '주문하기' 버튼을 눌러 카카오톡 채널로 생년월일시를 보내주시면, 대박공방이 사주 오행을 무료로 꼼꼼히 살펴본 뒤 가장 잘 맞는 팔찌와 손목 사이즈에 맞춰 정성껏 제작해 드립니다.
+        </p>
+        <a href="http://pf.kakao.com/_ulqkX" target="_blank" rel="noopener noreferrer" class="craft-kakao-btn">
+          <span class="kakao-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.48 2 10.77c0 2.75 1.83 5.16 4.58 6.53l-.95 3.49c-.08.31.26.57.53.39l4.06-2.7c.58.08 1.18.12 1.78.12 5.52 0 10-3.48 10-7.77S17.52 3 12 3z"/></svg>
+          </span>
+          대박공방 카톡 채널에서 무료 사주 상담하기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 하단 푸터: 운영시간, 연락처, 인스타그램 링크 -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>대박공방</h3>
+          <p>
+            따뜻한 마음과 좋은 기운을 엮는 오행 원석 공방입니다.<br />
+            당신의 하루가 편안하고 단단해지기를 진심으로 응원합니다.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>운영 시간</h4>
+          <ul>
+            <li>평일 : 오전 10:00 ~ 오후 19:00</li>
+            <li>점심 : 오후 12:30 ~ 오후 13:30</li>
+            <li>주말 및 공휴일 : 휴무 (카톡 문의 가능)</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>연락처 및 인스타그램</h4>
+          <ul>
+            <li>전화 : 010-1234-5678</li>
+            <li>이메일 : hello@daebak-craft.kr</li>
+          </ul>
+          <a href="https://www.instagram.com/daebak_gongbang" target="_blank" rel="noopener noreferrer" class="insta-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            @daebak_gongbang
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 대박공방. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- 기운 선택 하이라이트 스크립트 -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const helperBtns = document.querySelectorAll('.helper-btn');
+      const productCards = document.querySelectorAll('.product-card');
+
+      helperBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetElement = btn.dataset.target;
+          const isAlreadyActive = btn.classList.contains('active');
+
+          helperBtns.forEach((b) => b.classList.remove('active'));
+          productCards.forEach((card) => card.classList.remove('highlighted'));
+
+          if (!isAlreadyActive) {
+            btn.classList.add('active');
+            const targetCard = document.querySelector(`.product-card[data-element="${targetElement}"]`);
+            if (targetCard) {
+              targetCard.classList.add('highlighted');
+              targetCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
